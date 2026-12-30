@@ -1,0 +1,1107 @@
+{
+ "categories": [
+  {
+   "slug": "dulces-y-salados",
+   "name": "Dulces y salados",
+   "description": "Picadas y boxes dulces y salados para compartir.",
+   "sort_order": 10
+  },
+  {
+   "slug": "ramos-de-rosas",
+   "name": "Ramos de rosas",
+   "description": "Rosas seleccionadas una a una, con envolturas y acabados que enamoran.",
+   "sort_order": 20
+  },
+  {
+   "slug": "ramos-de-girasoles",
+   "name": "Ramos de girasoles",
+   "description": "Girasoles radiantes para regalar luz y alegría.",
+   "sort_order": 30
+  },
+  {
+   "slug": "ramos-de-lirios",
+   "name": "Ramos de lirios",
+   "description": "Elegancia y aroma en cada tallo.",
+   "sort_order": 40
+  },
+  {
+   "slug": "ramos-de-tulipanes",
+   "name": "Ramos de tulipanes",
+   "description": "Tulipanes frescos por encargo. Escríbenos para confirmar tonos y disponibilidad.",
+   "sort_order": 50
+  },
+  {
+   "slug": "flores-variadas",
+   "name": "Flores variadas y más",
+   "description": "Diseños especiales inspirados en anime, películas y detalles únicos.",
+   "sort_order": 60
+  },
+  {
+   "slug": "money-bouquet",
+   "name": "Money Bouquet",
+   "description": "Rosas envueltas en billetes: el regalo que redefine la elegancia.",
+   "sort_order": 70
+  },
+  {
+   "slug": "boxes-y-detalles",
+   "name": "Boxes y detalles",
+   "description": "Boxes, decoraciones y detalles de lujo para sorprender.",
+   "sort_order": 80
+  }
+ ],
+ "products": [
+  {
+   "slug": "salty-and-deli",
+   "category": "dulces-y-salados",
+   "name": "Salty and deli",
+   "tag": "Picadita",
+   "description": "Ideal para compartir en momentos únicos: el mejor salami, kiwi, uvas verdes, frutillas, los quesos más deliciosos, junto galletas para untar en mermelada, cerezas y un toque de chocolate.",
+   "price": 32,
+   "featured": false,
+   "images": [
+    "salty-and-deli-1.webp"
+   ],
+   "sort_order": 101,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/salty-and-deli-1.webp"
+   ]
+  },
+  {
+   "slug": "dulce-sueno",
+   "category": "dulces-y-salados",
+   "name": "Dulce sueño",
+   "tag": "Picadita",
+   "description": "Para esos momentos llenos de amor y cariño, de lo rico que está no querrás compartir: Nutella, fresas, marshmallows, barquillos, gomitas y frutos secos, uufff… y que no falten las barritas de Kinder Bueno.",
+   "price": 37,
+   "featured": false,
+   "images": [
+    "dulce-sueno-1.webp"
+   ],
+   "sort_order": 102,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/dulce-sueno-1.webp"
+   ]
+  },
+  {
+   "slug": "salty-jumbo",
+   "category": "dulces-y-salados",
+   "name": "Salty jumbo",
+   "tag": "Picadita",
+   "description": "Como el delicioso Salty and deli, pero para reuniones grandes o para quienes comen muchisisísimo. Más grande y más rico 😉 Agregamos uvas moradas, pepinillos, aceitunas y más chocolate, esta vez almendras bañadas en 100% cacao amargo.",
+   "price": 60,
+   "featured": false,
+   "images": [
+    "salty-jumbo-1.webp"
+   ],
+   "sort_order": 103,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/salty-jumbo-1.webp"
+   ]
+  },
+  {
+   "slug": "sueno-jumbo",
+   "category": "dulces-y-salados",
+   "name": "Sueño jumbo",
+   "tag": "Picadita",
+   "description": "Para endulzar el momento y derretir cualquier corazón: como Dulce Sueño, ahora agregamos cupcakes, frambuesas y más, más, más chocolate, porque sí, nunca es suficiente dulce 🤭",
+   "price": 65,
+   "featured": false,
+   "images": [
+    "sueno-jumbo-1.webp"
+   ],
+   "sort_order": 104,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/sueno-jumbo-1.webp"
+   ]
+  },
+  {
+   "slug": "mini-love",
+   "category": "ramos-de-rosas",
+   "name": "Mini love",
+   "tag": "Ramo",
+   "description": "Media docena de rosas. Un gesto sencillo que deja huellas eternas.",
+   "price": 8.5,
+   "featured": true,
+   "images": [
+    "mini-love-1.webp"
+   ],
+   "sort_order": 201,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/mini-love-1.webp"
+   ]
+  },
+  {
+   "slug": "clasic-love",
+   "category": "ramos-de-rosas",
+   "name": "Clasic love",
+   "tag": "Ramo",
+   "description": "La belleza de las flores en su máxima expresión. Docena de rosas en su color favorito (tú lo sabes 😉).",
+   "price": 14.5,
+   "featured": false,
+   "images": [
+    "clasic-love-1.webp"
+   ],
+   "sort_order": 202,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/clasic-love-1.webp"
+   ]
+  },
+  {
+   "slug": "feliz-vida",
+   "category": "ramos-de-rosas",
+   "name": "Feliz vida",
+   "tag": "Ramo",
+   "description": "Ideal para cualquier celebración, para quienes quieren un detalle conquistador y diferente… con mucho significado: 25 rosas seleccionadas una a una.\n\n• Color de rosas a elección del cliente 🌹\n• Cinta personalizada +$3,50\n• Corona de piedras preciosas +$15,00",
+   "price": 24,
+   "featured": true,
+   "images": [
+    "feliz-vida-1.webp",
+    "feliz-vida-2.webp"
+   ],
+   "sort_order": 203,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/feliz-vida-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/feliz-vida-2.webp"
+   ]
+  },
+  {
+   "slug": "love-me",
+   "category": "ramos-de-rosas",
+   "name": "Love me",
+   "tag": "Ramo",
+   "description": "Un amor único merece un detalle distinto, un armado no tan común que la dejará fascinada 🎀\n\nElige su tono de rosas favorito.",
+   "price": 27,
+   "featured": false,
+   "images": [
+    "love-me-1.webp"
+   ],
+   "sort_order": 204,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/love-me-1.webp"
+   ]
+  },
+  {
+   "slug": "moments",
+   "category": "ramos-de-rosas",
+   "name": "Moments",
+   "tag": "Ramo",
+   "description": "12 rosas pastel y baby's breath. Inspirado en el amor, creado para celebrar la belleza de un cariño sincero.",
+   "price": 27,
+   "featured": false,
+   "images": [
+    "moments-1.webp"
+   ],
+   "sort_order": 205,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/moments-1.webp"
+   ]
+  },
+  {
+   "slug": "pasion",
+   "category": "ramos-de-rosas",
+   "name": "Pasión",
+   "tag": "Ramo",
+   "description": "Nacimos para apreciar los contrastes: la serenidad del blanco y la pasión del rojo. Ambos se complementan a pesar de ser dos polos opuestos…",
+   "price": 28,
+   "featured": false,
+   "images": [
+    "pasion-1.webp"
+   ],
+   "sort_order": 206,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/pasion-1.webp"
+   ]
+  },
+  {
+   "slug": "clasic-buchon",
+   "category": "ramos-de-rosas",
+   "name": "Clasic Buchón",
+   "tag": "Ramo",
+   "description": "Un verdadero ramo buchón impacta con un tamaño ideal y el intenso rojo de sus rosas: 25 rosas diseñadas para dar un volumen espectacular y una presencia inigualable. El delicado toque de baby breath entre las rosas añade una luz natural que simboliza la pureza del amor.",
+   "price": 30,
+   "featured": false,
+   "images": [
+    "clasic-buchon-1.webp",
+    "clasic-buchon-2.webp"
+   ],
+   "sort_order": 207,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/clasic-buchon-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/clasic-buchon-2.webp"
+   ]
+  },
+  {
+   "slug": "combo-hello-kitty-snoppy-osito",
+   "category": "ramos-de-rosas",
+   "name": "Combo Hello Kitty / Snoopy / Osito",
+   "tag": "Combo",
+   "description": "El ramo favorito de 24 rosas, acompañado de un peluche icónico 🎀\n\nIncluye cinta «Feliz cumpleaños» o «Feliz día».\nIncluye peluche (elige tu favorito: Hello Kitty, Snoopy u osito).",
+   "price": 38,
+   "featured": false,
+   "images": [
+    "combo-hello-kitty-snoppy-osito-1.webp"
+   ],
+   "sort_order": 208,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/combo-hello-kitty-snoppy-osito-1.webp"
+   ]
+  },
+  {
+   "slug": "dulce-amor",
+   "category": "ramos-de-rosas",
+   "name": "Dulce amor",
+   "tag": "Ramo",
+   "description": "Nada dice «Te amo» mejor que un detalle pensado exclusivamente para esa persona. Nuestra combinación de rosas y chocolates es el tributo perfecto.",
+   "price": 35,
+   "featured": false,
+   "images": [
+    "dulce-amor-1.webp"
+   ],
+   "sort_order": 209,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/dulce-amor-1.webp"
+   ]
+  },
+  {
+   "slug": "buchon-50",
+   "category": "ramos-de-rosas",
+   "name": "Buchón 50",
+   "tag": "Ramo",
+   "description": "El favorito para muchos: clásico de 50 rosas en su color favorito, ideal para cumpleaños. Incluye cinta solo de «Feliz cumpleaños».\n\nEXTRAS:\n• Cinta personalizada +$5,00\n• Corona grande de piedras +$20,00\n• Mariposas (cortesía de nosotros)",
+   "price": 48,
+   "featured": true,
+   "images": [
+    "buchon-50-1.webp",
+    "buchon-50-2.webp",
+    "buchon-50-3.webp"
+   ],
+   "sort_order": 210,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/buchon-50-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/buchon-50-2.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/buchon-50-3.webp"
+   ]
+  },
+  {
+   "slug": "buchon-75",
+   "category": "ramos-de-rosas",
+   "name": "Buchón 75",
+   "tag": "Ramo",
+   "description": "Este diseño celebra la belleza en su forma más pura: 75 rosas rojas de exportación. Incluye cinta «Feliz cumpleaños». Elige hasta 3 tonos de rosas distintos.",
+   "price": 72,
+   "featured": false,
+   "images": [
+    "buchon-75-1.webp",
+    "buchon-75-2.webp"
+   ],
+   "sort_order": 211,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/buchon-75-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/buchon-75-2.webp"
+   ]
+  },
+  {
+   "slug": "heart",
+   "category": "ramos-de-rosas",
+   "name": "Heart",
+   "tag": "Ramo",
+   "description": "Ideal para decir «estás en mis pensamientos» sin necesidad de una fecha especial. Incluye mini corona y mariposas.",
+   "price": 32,
+   "featured": true,
+   "images": [
+    "heart-1.webp"
+   ],
+   "sort_order": 212,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/heart-1.webp"
+   ]
+  },
+  {
+   "slug": "velvet-love",
+   "category": "ramos-de-rosas",
+   "name": "Velvet love",
+   "tag": "Ramo",
+   "description": "Es el equilibrio perfecto entre la sofisticación y la abundancia, ideal para aniversarios, cumpleaños o momentos que merecen celebrarse en grande.",
+   "price": 55,
+   "featured": false,
+   "images": [
+    "velvet-love-1.webp"
+   ],
+   "sort_order": 213,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/velvet-love-1.webp"
+   ]
+  },
+  {
+   "slug": "gran-amor",
+   "category": "ramos-de-rosas",
+   "name": "Gran amor",
+   "tag": "Ramo",
+   "description": "La máxima expresión del romance y el estatus. Un majestuoso manto de 100 rosas, esculpido en una imponente forma de corazón para crear una obra de arte floral inolvidable.",
+   "price": 125,
+   "featured": false,
+   "images": [
+    "gran-amor-1.webp"
+   ],
+   "sort_order": 214,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/gran-amor-1.webp"
+   ]
+  },
+  {
+   "slug": "prestigio-100",
+   "category": "ramos-de-rosas",
+   "name": "Prestigio 100",
+   "tag": "Ramo",
+   "description": "El impacto visual de ver un manto de 100 rosas juntas es simplemente inexplicable.\n\n• Elige hasta 4 tonos de rosas\n• Cinta personalizada\n• Transporte seguro\n• Corona de piedras preciosas +$20,00",
+   "price": 115,
+   "featured": false,
+   "images": [
+    "prestigio-100-1.webp",
+    "prestigio-100-2.webp",
+    "prestigio-100-3.webp",
+    "prestigio-100-4.webp"
+   ],
+   "sort_order": 215,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/prestigio-100-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/prestigio-100-2.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/prestigio-100-3.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/prestigio-100-4.webp"
+   ]
+  },
+  {
+   "slug": "200-roses",
+   "category": "ramos-de-rosas",
+   "name": "200 roses",
+   "tag": "Ramo",
+   "description": "200 rosas, el tamaño de un detalle que jamás olvidará. Incluye cinta con mensaje personalizado. Escoge hasta 8 tonos de rosas.",
+   "price": 225,
+   "featured": false,
+   "images": [
+    "200-roses-1.webp"
+   ],
+   "sort_order": 216,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/200-roses-1.webp"
+   ]
+  },
+  {
+   "slug": "250-corazones",
+   "category": "ramos-de-rosas",
+   "name": "250 corazones",
+   "tag": "Ramo",
+   "description": "250 rosas para robarse su corazón en un respiro. Incluye cinta personalizada y combina hasta 10 tonos de rosas.",
+   "price": 265,
+   "featured": false,
+   "images": [
+    "250-corazones-1.webp"
+   ],
+   "sort_order": 217,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/250-corazones-1.webp"
+   ]
+  },
+  {
+   "slug": "400-rosas",
+   "category": "ramos-de-rosas",
+   "name": "400 rosas",
+   "tag": "Ramo",
+   "description": "Lujo sin medidas. 400 rosas monumentales para quienes lo quieren todo. Incluye cinta personalizada.",
+   "price": 450,
+   "featured": false,
+   "images": [
+    "400-rosas-1.webp"
+   ],
+   "sort_order": 218,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/400-rosas-1.webp"
+   ]
+  },
+  {
+   "slug": "500-amor-sin-limites",
+   "category": "ramos-de-rosas",
+   "name": "500, amor sin límites",
+   "tag": "Ramo",
+   "description": "Amor infinito. 500 rosas hechas obra de arte para momentos irrepetibles. Incluye cinta personalizada. Tonos de rosas: todos sus favoritos.",
+   "price": 575,
+   "featured": false,
+   "images": [
+    "500-amor-sin-limites-1.webp"
+   ],
+   "sort_order": 219,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/500-amor-sin-limites-1.webp"
+   ]
+  },
+  {
+   "slug": "mi-sol",
+   "category": "ramos-de-girasoles",
+   "name": "Mi sol",
+   "tag": "Ramo",
+   "description": "Girasoles acompañados de baby breath. El detalle ideal para sorprender sin razón, solo por amor.",
+   "price": 18,
+   "featured": true,
+   "images": [
+    "mi-sol-1.webp",
+    "mi-sol-2.webp"
+   ],
+   "sort_order": 301,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/mi-sol-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/mi-sol-2.webp"
+   ]
+  },
+  {
+   "slug": "mi-vida",
+   "category": "ramos-de-girasoles",
+   "name": "Mi vida",
+   "tag": "Ramo",
+   "description": "Hermosos 5 girasoles acompañados de astromelias, y con un delicioso aroma a eucalipto. El detalle perfecto para todo momento.",
+   "price": 25,
+   "featured": false,
+   "images": [
+    "mi-vida-1.webp"
+   ],
+   "sort_order": 302,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/mi-vida-1.webp"
+   ]
+  },
+  {
+   "slug": "alegria",
+   "category": "ramos-de-girasoles",
+   "name": "Alegría",
+   "tag": "Ramo",
+   "description": "Ideal para quienes creen que los mejores regalos son los que nacen del corazón, en un tamaño ideal para alegrarle su día. Alrededor de 13 girasoles.",
+   "price": 33,
+   "featured": false,
+   "images": [
+    "alegria-1.webp"
+   ],
+   "sort_order": 303,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/alegria-1.webp"
+   ]
+  },
+  {
+   "slug": "vibrante",
+   "category": "ramos-de-girasoles",
+   "name": "Vibrante",
+   "tag": "Ramo",
+   "description": "Un detalle lleno de volumen, baby breath y eucalipto, como protagonista 8 girasoles 🌻",
+   "price": 36,
+   "featured": false,
+   "images": [
+    "vibrante-1.webp"
+   ],
+   "sort_order": 304,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/vibrante-1.webp"
+   ]
+  },
+  {
+   "slug": "sunshine",
+   "category": "ramos-de-girasoles",
+   "name": "Sunshine",
+   "tag": "Ramo",
+   "description": "Contraste rosado, rayos lilas, un atributo al atardecer y el sol.",
+   "price": 40,
+   "featured": false,
+   "images": [
+    "sunshine-1.webp"
+   ],
+   "sort_order": 305,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/sunshine-1.webp"
+   ]
+  },
+  {
+   "slug": "luz-y-amor",
+   "category": "ramos-de-girasoles",
+   "name": "Luz y amor",
+   "tag": "Ramo",
+   "description": "Pocos tienen la dicha de admirar los lirios junto a los girasoles. Arte, luz y amor en un ramo.",
+   "price": 47,
+   "featured": true,
+   "images": [
+    "luz-y-amor-1.webp",
+    "luz-y-amor-2.webp"
+   ],
+   "sort_order": 306,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/luz-y-amor-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/luz-y-amor-2.webp"
+   ]
+  },
+  {
+   "slug": "coqueta",
+   "category": "ramos-de-girasoles",
+   "name": "Coqueta",
+   "tag": "Ramo",
+   "description": "Las rosas rojas y los girasoles nacieron para estar juntos. Elegantes y encantadores.",
+   "price": 65,
+   "featured": false,
+   "images": [
+    "coqueta-1.webp"
+   ],
+   "sort_order": 307,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/coqueta-1.webp"
+   ]
+  },
+  {
+   "slug": "amanecer",
+   "category": "ramos-de-girasoles",
+   "name": "Amanecer",
+   "tag": "Ramo",
+   "description": "Alrededor de 30-35 girasoles diseñados para brillar todos en conjunto, un tamaño precioso y llamativo.",
+   "price": 75,
+   "featured": false,
+   "images": [
+    "amanecer-1.webp"
+   ],
+   "sort_order": 308,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/amanecer-1.webp"
+   ]
+  },
+  {
+   "slug": "amor-mio",
+   "category": "ramos-de-girasoles",
+   "name": "Amor mío",
+   "tag": "Ramo",
+   "description": "Hay momentos donde los detalles pequeños no alcanzan para expresar lo que dicta el corazón. Un imponente ramo de 50-60 girasoles seleccionados, acompañado de una cinta de satén personalizada con tu mensaje de amor.",
+   "price": 95,
+   "featured": false,
+   "images": [
+    "amor-mio-1.webp",
+    "amor-mio-2.webp"
+   ],
+   "sort_order": 309,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/amor-mio-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/amor-mio-2.webp"
+   ]
+  },
+  {
+   "slug": "amor-mio-completo",
+   "category": "ramos-de-girasoles",
+   "name": "Amor mío + chocolates y oso",
+   "tag": "Combo",
+   "description": "El combo exclusivo completo: un imponente ramo de 50-60 girasoles con cinta de satén personalizada con tu mensaje de amor, un oso gigante premium y la dulzura inconfundible de chocolates Ferrero Rocher. No es solo un regalo; es una declaración de que tu amor no conoce límites 🍫🧸",
+   "price": 145,
+   "featured": false,
+   "images": [
+    "amor-mio-completo-1.webp",
+    "amor-mio-completo-2.webp"
+   ],
+   "sort_order": 310,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/amor-mio-completo-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/amor-mio-completo-2.webp"
+   ]
+  },
+  {
+   "slug": "lirio",
+   "category": "ramos-de-lirios",
+   "name": "Lirio",
+   "tag": "Ramo",
+   "description": "Un gesto que dice más que cualquier palabra. 1 lirio.",
+   "price": 6.5,
+   "featured": false,
+   "images": [
+    "lirio-1.webp"
+   ],
+   "sort_order": 401,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/lirio-1.webp"
+   ]
+  },
+  {
+   "slug": "lilys",
+   "category": "ramos-de-lirios",
+   "name": "Lilys",
+   "tag": "Ramo",
+   "description": "3 tallos de lirios, el favorito de muchos por su sencillez y encanto.",
+   "price": 16,
+   "featured": false,
+   "images": [
+    "lilys-1.webp"
+   ],
+   "sort_order": 402,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/lilys-1.webp"
+   ]
+  },
+  {
+   "slug": "lilibeth",
+   "category": "ramos-de-lirios",
+   "name": "Lilibeth",
+   "tag": "Ramo",
+   "description": "Las astromelias y los lirios nacieron para estar juntos, así que nosotros hicimos caso a este llamado.",
+   "price": 20,
+   "featured": false,
+   "images": [
+    "lilibeth-1.webp"
+   ],
+   "sort_order": 403,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/lilibeth-1.webp"
+   ]
+  },
+  {
+   "slug": "linda",
+   "category": "ramos-de-lirios",
+   "name": "Linda",
+   "tag": "Ramo",
+   "description": "Ideal si deseas un ramo voluminoso. Como protagonista, 4 tallos de lirios 🎀",
+   "price": 22.5,
+   "featured": false,
+   "images": [
+    "linda-1.webp"
+   ],
+   "sort_order": 404,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/linda-1.webp"
+   ]
+  },
+  {
+   "slug": "litofania",
+   "category": "ramos-de-lirios",
+   "name": "Litofanía",
+   "tag": "Ramo",
+   "description": "Qué dicha la nuestra de apreciar los colores de la naturaleza: rosas rojas y lirios rosas, te enamorarán con el aroma acompañado del eucalipto. Elegancia y belleza.",
+   "price": 34,
+   "featured": false,
+   "images": [
+    "litofania-1.webp"
+   ],
+   "sort_order": 405,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/litofania-1.webp"
+   ]
+  },
+  {
+   "slug": "lively",
+   "category": "ramos-de-lirios",
+   "name": "Lively",
+   "tag": "Ramo",
+   "description": "Ideal para celebrar la vida. 24 rosas rodeadas de astromelias, en su punto máximo de belleza… lirios. Incluye cinta «Feliz cumpleaños».",
+   "price": 35,
+   "featured": false,
+   "images": [
+    "lively-1.webp"
+   ],
+   "sort_order": 406,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/lively-1.webp"
+   ]
+  },
+  {
+   "slug": "armonia",
+   "category": "ramos-de-lirios",
+   "name": "Armonía",
+   "tag": "Ramo",
+   "description": "En Roses Lolas nos gusta romper lo tradicional. En este ramo, las 50 rosas se agrupan para crear volumen, mientras que los lirios se posicionan estratégicamente. Este bouquet es una verdadera pieza de exhibición para las amantes de las flores.",
+   "price": 55,
+   "featured": false,
+   "images": [
+    "armonia-1.webp",
+    "armonia-2.webp",
+    "armonia-3.webp"
+   ],
+   "sort_order": 407,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/armonia-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/armonia-2.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/armonia-3.webp"
+   ]
+  },
+  {
+   "slug": "melodia",
+   "category": "ramos-de-lirios",
+   "name": "Melodía",
+   "tag": "Ramo",
+   "description": "Como una canción para enamorar, esa melodía que nunca saldrá de su mente. En este detalle los lirios nos guían, con su forma natural dirigen la forma y el volumen del detalle; como antagonistas, distintas flores como rosas y baby breath. ¿Ama los lirios? Entonces este es para ella.",
+   "price": 65,
+   "featured": false,
+   "images": [
+    "melodia-1.webp",
+    "melodia-2.webp"
+   ],
+   "sort_order": 408,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/melodia-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/melodia-2.webp"
+   ]
+  },
+  {
+   "slug": "1-tulipan",
+   "category": "ramos-de-tulipanes",
+   "name": "1 tulipán",
+   "tag": "Ramo",
+   "description": "Un tulipán fresco para un detalle sencillo y especial.\n\nImportante: los pedidos de tulipanes usualmente llegan lunes o miércoles. Consulta por WhatsApp el tono o color específico que deseas; también puedes pedir distintos tonos para un solo detalle.",
+   "price": 15,
+   "featured": false,
+   "images": [
+    "1-tulipan-1.webp"
+   ],
+   "sort_order": 501,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/1-tulipan-1.webp"
+   ]
+  },
+  {
+   "slug": "3-tulipanes",
+   "category": "ramos-de-tulipanes",
+   "name": "3 tulipanes",
+   "tag": "Ramo",
+   "description": "Tres tulipanes frescos para un detalle delicado y distinto.\n\nImportante: los pedidos de tulipanes usualmente llegan lunes o miércoles. Consulta por WhatsApp el tono o color específico que deseas; también puedes pedir distintos tonos para un solo detalle.",
+   "price": 35,
+   "featured": false,
+   "images": [
+    "3-tulipanes-1.webp"
+   ],
+   "sort_order": 502,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/3-tulipanes-1.webp"
+   ]
+  },
+  {
+   "slug": "5-tulipanes",
+   "category": "ramos-de-tulipanes",
+   "name": "5 tulipanes",
+   "tag": "Ramo",
+   "description": "Cinco tulipanes frescos, un regalo lleno de color y elegancia.\n\nImportante: los pedidos de tulipanes usualmente llegan lunes o miércoles. Consulta por WhatsApp el tono o color específico que deseas; también puedes pedir distintos tonos para un solo detalle.",
+   "price": 45,
+   "featured": false,
+   "images": [
+    "5-tulipanes-1.webp"
+   ],
+   "sort_order": 503,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/5-tulipanes-1.webp"
+   ]
+  },
+  {
+   "slug": "7-tulipanes",
+   "category": "ramos-de-tulipanes",
+   "name": "7 tulipanes",
+   "tag": "Ramo",
+   "description": "Siete tulipanes frescos para sorprender con un detalle diferente.\n\nImportante: los pedidos de tulipanes usualmente llegan lunes o miércoles. Consulta por WhatsApp el tono o color específico que deseas; también puedes pedir distintos tonos para un solo detalle.",
+   "price": 55,
+   "featured": false,
+   "images": [
+    "7-tulipanes-1.webp"
+   ],
+   "sort_order": 504,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/7-tulipanes-1.webp"
+   ]
+  },
+  {
+   "slug": "10-tulipanes",
+   "category": "ramos-de-tulipanes",
+   "name": "10 tulipanes",
+   "tag": "Ramo",
+   "description": "Diez tulipanes frescos, un ramo generoso y muy elegante.\n\nImportante: los pedidos de tulipanes usualmente llegan lunes o miércoles. Consulta por WhatsApp el tono o color específico que deseas; también puedes pedir distintos tonos para un solo detalle.",
+   "price": 65,
+   "featured": false,
+   "images": [
+    "10-tulipanes-1.webp"
+   ],
+   "sort_order": 505,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/10-tulipanes-1.webp"
+   ]
+  },
+  {
+   "slug": "25-tulipanes",
+   "category": "ramos-de-tulipanes",
+   "name": "25 tulipanes",
+   "tag": "Ramo",
+   "description": "Veinticinco tulipanes frescos para un detalle verdaderamente especial. También puedes agregar tulipanes por un costo menor a tu ramo de flores favorito del catálogo: envíanos una captura del detalle y cuántos tulipanes deseas.\n\nImportante: los pedidos de tulipanes usualmente llegan lunes o miércoles. Consulta por WhatsApp el tono o color específico que deseas; también puedes pedir distintos tonos para un solo detalle.",
+   "price": 165,
+   "featured": false,
+   "images": [
+    "25-tulipanes-1.webp",
+    "25-tulipanes-2.webp"
+   ],
+   "sort_order": 506,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/25-tulipanes-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/25-tulipanes-2.webp"
+   ]
+  },
+  {
+   "slug": "unforgettable",
+   "category": "ramos-de-tulipanes",
+   "name": "Unforgettable",
+   "tag": "Ramo",
+   "description": "10 tulipanes de su color o tonos favoritos, acompañados de lindos crisantemos. Un jardín para enamorar.",
+   "price": 72,
+   "featured": true,
+   "images": [
+    "unforgettable-1.webp"
+   ],
+   "sort_order": 507,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/unforgettable-1.webp"
+   ]
+  },
+  {
+   "slug": "breathtaking",
+   "category": "ramos-de-tulipanes",
+   "name": "Breathtaking",
+   "tag": "Ramo",
+   "description": "10 tulipanes, pero esta vez rodeados de 25 rosas. Combina sus colores favoritos para que este detalle sea el protagonista de su corazón. Elegancia y amor puro.",
+   "price": 85,
+   "featured": false,
+   "images": [
+    "breathtaking-1.webp"
+   ],
+   "sort_order": 508,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/breathtaking-1.webp"
+   ]
+  },
+  {
+   "slug": "el-viaje-de-chihiro",
+   "category": "flores-variadas",
+   "name": "El viaje de Chihiro",
+   "tag": "Ramo",
+   "description": "Un toque de magia inspirado en Studio Ghibli. El icónico ramo de flores de «El viaje de Chihiro». Un diseño místico y lleno de encanto, perfecto para los verdaderos amantes de esta película y los detalles únicos.",
+   "price": 20,
+   "featured": true,
+   "images": [
+    "el-viaje-de-chihiro-1.webp"
+   ],
+   "sort_order": 601,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/el-viaje-de-chihiro-1.webp"
+   ]
+  },
+  {
+   "slug": "chain-sawman",
+   "category": "flores-variadas",
+   "name": "Chain Sawman",
+   "tag": "Ramo",
+   "description": "Inspirado en el inolvidable ramo de Denji, este diseño combina gerberas radiantes y delicadas astromelias en tonos rosados con nuestro exclusivo estilo de envoltura coreana. Perfecto para regalarle a esa persona especial que ama el anime.",
+   "price": 25,
+   "featured": false,
+   "images": [
+    "chain-sawman-1.webp"
+   ],
+   "sort_order": 602,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/chain-sawman-1.webp"
+   ]
+  },
+  {
+   "slug": "falling-for-u",
+   "category": "flores-variadas",
+   "name": "Falling for u",
+   "tag": "Ramo",
+   "description": "6 gerberas significan «Estoy enamorado de ti» o eso dicen… ¿qué significado le daría esa persona a este ramo lleno de dulzura?",
+   "price": 26,
+   "featured": false,
+   "images": [
+    "falling-for-u-1.webp"
+   ],
+   "sort_order": 603,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/falling-for-u-1.webp"
+   ]
+  },
+  {
+   "slug": "vibras",
+   "category": "flores-variadas",
+   "name": "Vibras",
+   "tag": "Ramo",
+   "description": "Las astromelias por sí solas roban corazones, un ramo distinto porque son pocos quienes se atreven a admirarlas por sí solas, coloridas y voluminosas.",
+   "price": 20,
+   "featured": false,
+   "images": [
+    "vibras-1.webp"
+   ],
+   "sort_order": 604,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/vibras-1.webp"
+   ]
+  },
+  {
+   "slug": "envoltura-butterfly",
+   "category": "flores-variadas",
+   "name": "Envoltura Butterfly",
+   "tag": "Envoltura",
+   "description": "Una envoltura distinta de los diseños usuales: haz de tu detalle un ramo lleno de magia de hadas ✨ Elige tu detalle favorito, envíanos una captura y cuéntanos que deseas la envoltura «butterfly» o de «mariposa». Listo, prepárate para la magia 🪄",
+   "price": 5,
+   "featured": false,
+   "images": [
+    "envoltura-butterfly-1.webp",
+    "envoltura-butterfly-2.webp"
+   ],
+   "sort_order": 605,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/envoltura-butterfly-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/envoltura-butterfly-2.webp"
+   ]
+  },
+  {
+   "slug": "jardin-de-vida",
+   "category": "flores-variadas",
+   "name": "Jardín de vida",
+   "tag": "Ramo",
+   "description": "Un jardín lleno de vida: 50 rosas frescas y amor, lirios, astromelias, perritos, crisantemos… todo pensado en sus tonos favoritos para hacer este detalle inolvidable, el favorito de quienes aman los ramos grandes y las variedades de flores que ofrece la naturaleza.",
+   "price": 85,
+   "featured": false,
+   "images": [
+    "jardin-de-vida-1.webp",
+    "jardin-de-vida-2.webp",
+    "jardin-de-vida-3.webp"
+   ],
+   "sort_order": 606,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/jardin-de-vida-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/jardin-de-vida-2.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/jardin-de-vida-3.webp"
+   ]
+  },
+  {
+   "slug": "money-bouquet",
+   "category": "money-bouquet",
+   "name": "Money Bouquet",
+   "tag": "Ramo",
+   "description": "Descubre el regalo que redefine la elegancia. Nuestro ramo de rosas envueltas en billetes es una pieza de diseño vanguardista que utiliza cada billete como parte de la envoltura individual de la flor. Tamaño 25 rosas, aproximadamente 15 billetes.\n\nPrecio + valor del dinero a obsequiar.",
+   "price": 35,
+   "featured": true,
+   "images": [
+    "money-bouquet-1.webp",
+    "money-bouquet-2.webp"
+   ],
+   "sort_order": 701,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/money-bouquet-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/money-bouquet-2.webp"
+   ]
+  },
+  {
+   "slug": "royal-bouquet",
+   "category": "money-bouquet",
+   "name": "Royal Bouquet",
+   "tag": "Ramo",
+   "description": "Nuestra pieza más exclusiva. Este ramo no solo deslumbra por su belleza, sino por el valor que lleva dentro. Hemos entrelazado 50 billetes cuidadosamente moldeados para formar una estructura majestuosa. Es el equilibrio perfecto entre un detalle sentimental y un regalo práctico que ella podrá disfrutar a su manera. Tamaño aprox. ramo de 50 rosas.\n\nPrecio + valor del dinero que se va a obsequiar.",
+   "price": 55,
+   "featured": false,
+   "images": [
+    "royal-bouquet-1.webp",
+    "royal-bouquet-2.webp",
+    "royal-bouquet-3.webp"
+   ],
+   "sort_order": 702,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/royal-bouquet-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/royal-bouquet-2.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/royal-bouquet-3.webp"
+   ]
+  },
+  {
+   "slug": "mom-box",
+   "category": "boxes-y-detalles",
+   "name": "La mejor mamá del mundo · Mom Box",
+   "tag": "Box",
+   "description": "Nuestro exclusivo box «La mejor mamá del mundo» es el complemento ideal para esos besos y risas en familia. Rosas rojas, Ferrero dorados y ese toque de distinción con frase personalizada.",
+   "price": 45,
+   "featured": false,
+   "images": [
+    "mom-box-1.webp",
+    "mom-box-2.webp"
+   ],
+   "sort_order": 801,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/mom-box-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/mom-box-2.webp"
+   ]
+  },
+  {
+   "slug": "room-decor",
+   "category": "boxes-y-detalles",
+   "name": "Room decor",
+   "tag": "Combo",
+   "description": "Sorprender a esa persona no tiene que ser complicado, porque nosotros nos encargamos. Una decoración de dormitorio o cualquier espacio, siempre será una sorpresa que nadie se espera, un clásico que llena de alegría y que con nosotros se lleva algo más: un exclusivo ramo de flores ✨\n\nIncluye:\n• Ramo de 50 rosas\n• Decoración de globos en techo\n• Globos «Happy Birthday» o «Feliz Cumpleaños»\n• Número de cumpleaños en globos\n• Globos y pétalos de rosas en el suelo\n• Movilización incluida\n\nImportante: una parte del montaje la hacemos un día antes y otra parte hay que armarla en el dormitorio o sitio a sorprender. Este armado presencial puede tardar entre 2 y 3 horas (tenlo en cuenta para la sorpresa).",
+   "price": 95,
+   "featured": true,
+   "images": [
+    "room-decor-1.webp",
+    "room-decor-2.webp"
+   ],
+   "sort_order": 802,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/room-decor-1.webp",
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/room-decor-2.webp"
+   ]
+  },
+  {
+   "slug": "luxury-love",
+   "category": "boxes-y-detalles",
+   "name": "Luxury love",
+   "tag": "Ramo",
+   "description": "En una base exclusiva coronamos el detalle Luxury love; su nombre lo dice todo. Personaliza esas palabras que marcarán un antes y un después. Todos merecemos un amor de este tamaño y más. Incluye alrededor de 50 Ferrero, 100 rosas, corona y cinta personalizada.",
+   "price": 175,
+   "featured": false,
+   "images": [
+    "luxury-love-1.webp"
+   ],
+   "sort_order": 803,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/luxury-love-1.webp"
+   ]
+  },
+  {
+   "slug": "amor-verdadero-mega-heart-box",
+   "category": "boxes-y-detalles",
+   "name": "Amor verdadero · Mega Heart Box",
+   "tag": "Box",
+   "description": "Para un toque extra de dulzura y lujo, hemos salpicado esta magnífica estructura con chocolates Ferrero Rocher, creando una experiencia sensorial inolvidable. Cada rosa aterciopelada y cada girasol han sido meticulosamente dispuestos para crear una simetría impecable, convirtiendo este detalle en una verdadera obra de arte floral.",
+   "price": 250,
+   "featured": false,
+   "images": [
+    "amor-verdadero-mega-heart-box-1.webp"
+   ],
+   "sort_order": 804,
+   "image_urls": [
+    "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/productos/amor-verdadero-mega-heart-box-1.webp"
+   ]
+  }
+ ],
+ "settings": {
+  "shop_name": "Roses Lolas",
+  "tagline": "Flores y detalles",
+  "announcement": "✨ Pedidos por WhatsApp · Retiro en Barrio San Agustín o delivery coordinado por taxi/motorizado",
+  "hero_title": "Flores y detalles que enamoran",
+  "hero_subtitle": "Ramos, boxes y sorpresas hechas con amor en Manta. Arma tu pedido y envíalo directo a nuestro WhatsApp.",
+  "whatsapp": "593961083000",
+  "whatsapp_display": "+593 96 108 3000",
+  "whatsapp_secondary": "593963924026",
+  "whatsapp_secondary_display": "+593 96 392 4026",
+  "instagram": "roseslolas",
+  "location": "Somos una tienda online. Puedes retirar tus detalles en Barrio San Agustín, Manta (pide la ubicación GPS por WhatsApp).",
+  "delivery_note": "Envíanos la ubicación GPS donde deseas la entrega para cotizar con un taxi o motorizado según el tamaño del detalle.",
+  "payment_methods": [
+   "Pago con tarjeta de crédito (Payphone)",
+   "Western Union",
+   "Transferencias",
+   "Efectivo (mínimo 50% del pago para agendar tu pedido o el valor total)"
+  ],
+  "checkout_note": "Los pedidos se confirman por WhatsApp. Los valores de delivery se cotizan según tu ubicación y el tamaño del detalle."
+ },
+ "site": {
+  "galeria-1": "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/sitio/galeria-1.webp",
+  "galeria-2": "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/sitio/galeria-2.webp",
+  "galeria-3": "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/sitio/galeria-3.webp",
+  "galeria-4": "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/sitio/galeria-4.webp",
+  "galeria-5": "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/sitio/galeria-5.webp",
+  "galeria-6": "https://ahv0e7wvw0czawy3.public.blob.vercel-storage.com/sitio/galeria-6.webp"
+ }
+}
